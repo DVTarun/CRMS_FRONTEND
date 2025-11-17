@@ -1,0 +1,11 @@
+version: '3.9'
+
+services:
+  crms-frontend:
+    container_name: crms-frontend
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    restart: always
